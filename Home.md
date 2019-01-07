@@ -5,5 +5,5 @@ Supported protocols
 [CORAL-SDN protocol video](https://www.youtube.com/embed/eOEJwgWmHmU)
 ### Adaptable-RPL
 
-MINOS Architecture
+## MINOS Architecture
 ![MINOS Architecture](https://github.com/SWNRG/minos/blob/master/MINOSArchitecturev4.jpg)
