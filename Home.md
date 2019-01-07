@@ -6,5 +6,6 @@ Supported protocols
 ### Adaptable-RPL
 
 MINOS Architecture
+![MINOS Architecture](https://github.com/SWNRG/minos/blob/master/MINOSArchitecturev4.pdf)
 
 
