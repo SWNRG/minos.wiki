@@ -1,5 +1,7 @@
 # **MINOS**
 ## A Multi-protocol Software Defined Networking Platform for the Internet of Things
+### GUI in Action
+![GUI](https://github.com/SWNRG/minos/tree/master/GUI/dashboardA.pdf.png)
 Supported protocols
 ### CORAL-SDN: A Software-Defined Networking Solution for the Internet of Things
 [CORAL-SDN protocol video](https://www.youtube.com/embed/eOEJwgWmHmU)
